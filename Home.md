@@ -1,1 +1,1 @@
-Welcome to the brunstadtv wiki!
+Welcome to the BrunstadTV wiki!
